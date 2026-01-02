@@ -1,2 +1,2 @@
 # Data-Science-scripts
-The repo contains some data science scripts on various topics 
+La repository contiene scripts di vario genere in ambito Data Science.
